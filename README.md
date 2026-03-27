@@ -1,0 +1,2 @@
+# GojoSMP
+my private server
